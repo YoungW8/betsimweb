@@ -1,12 +1,12 @@
 {
   "version": 1,
   "artifacts": {
-    "Build/betsimweb.data": "bcf7addb3406e946a8ca05ea74431e8625ecbb81a2a26ea9d44e165d4e3379ee",
+    "Build/betsimweb.data": "a51bfa3748d5e3ea83779557031efb8bff3a422de938ac34d2ecbf00a1fa0d22",
     "Build/betsimweb.framework.js": "f0e00f257a5668c27d12681f451acd4e6f591e173eb63500dc7c1bc873737732",
-    "Build/betsimweb.loader.js": "a4b71a7140b98623f9e6f1211accd98bb28a22392f8ea3677646df8f3d4d7683",
-    "Build/betsimweb.wasm.gz": "092b1c12d4a6d856e70f0ecc4d8e4d69aaa2988d1c2ace32af6921ed021e1d95",
-    "StreamingAssets/PocketWeb/pocket-web.build.json": "a307b054993a880cff2f8e70c8836edd051ea8a548f0245be59a139d7be7cb90",
-    "StreamingAssets/PocketWeb/pocket-web.js": "1f014aada420f6455364e28d3bbb8d8d7eeae90f5894c2ea893ea7655fb337c2",
+    "Build/betsimweb.loader.js": "1ea86b6f3fdae438c2e110a104c651f214cda82fed54b7f4a96a000c791c7447",
+    "Build/betsimweb.wasm.gz": "208a8c420f21c689b921fa0d7865c3b2c0ecd673422ab13ad0dd3200b8119aa9",
+    "StreamingAssets/PocketWeb/pocket-web.build.json": "f242e8fe4c0a9cb3c4f48d0ba7be76c7a1e8a07af8e23e4bd5e3ca1122cd40a8",
+    "StreamingAssets/PocketWeb/pocket-web.js": "d63fcc58e0b57d1d69d72e4e4a720fc8ac8055a7fddfe6630f6dd04a6d4412c2",
     "TemplateData/MemoryProfiler.png": "0ce87be20d0c24ab6cb73b57de2004da261cc2a641e69319c6ae3fe11fc85483",
     "TemplateData/favicon.ico": "9c13beb90ee8f70580d52a21d5233970d1c89e71e4a34a462c22610941c3c77f",
     "TemplateData/fullscreen-button.png": "21221581673a54b8139d408d4a3f8d2b879e86827d4b6fc53b995ff7a99ee3e9",
